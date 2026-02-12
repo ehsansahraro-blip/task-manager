@@ -46,4 +46,6 @@ class TaskManager:
         except FileNotFoundError :
              pass
          
-                
+    def list_tasks(self):
+         for task in self.tasks:
+              print(task.title, "-", task.priority)
